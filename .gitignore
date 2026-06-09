@@ -1,1 +1,6 @@
 site/
+DOE_*/
+fortran_new/doe_compiled_results.csv
+fortran_new/ml_dataset_compiled.csv
+fortran_new/keyhole_porosity_vs_timestep.png
+fortran_new/ml_dataset_processing_window.png
